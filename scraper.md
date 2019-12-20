@@ -1,6 +1,3 @@
-### google image scraper
-googleは連続scrapingはipのアドレスブロックする可能性があるのでクリックする時10－20秒のdelayを入れる
-
 ### python 3.6
 -beautifulSoup (●pip install bs4)
 
