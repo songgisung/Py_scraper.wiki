@@ -1,0 +1,2 @@
+google image scraper
+googleは連続scrapingはipのアドレスブロックする可能性があるのでクリックする時10－20秒のdelayを入れる
